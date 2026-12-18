@@ -12,7 +12,7 @@ export const content = {
     eyebrow: '학교 앞 마감 할인',
     titleLead: '저녁값은 낮추고, ',
     titleAccent: '한 끼는 든든하게',
-    description: '학교 앞 마감 할인 메뉴, 예약하고 픽업하세요.',
+    description: '학교 앞 마감 할인 메뉴, 예약하고 픽업하세요!',
   },
   waitlist: {
     title: '세이브밥 대기자 등록',
